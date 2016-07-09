@@ -1,6 +1,8 @@
 Welcome to the miniscript wiki!
 
-The following documentation is available.
+The Javadocs can be found on the [official website](https://mini2dx.github.io/miniscript/).
+
+The following guides are available here.
 
 * [Setting Up](https://github.com/mini2Dx/miniscript/wiki/Setting-Up)
 * [Basic Scripting](https://github.com/mini2Dx/miniscript/wiki/Basic-Scripting)

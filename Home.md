@@ -9,3 +9,4 @@ The following guides are available here.
 * [Interacting with Game Objects](https://github.com/mini2Dx/miniscript/wiki/Interacting-with-game-objects)
 * [Pre-compiling scripts](https://github.com/mini2Dx/miniscript/wiki/Pre-compiling-scripts)
 * [Script Hooks](https://github.com/mini2Dx/miniscript/wiki/Script-Hooks)
+* [Sandboxing](https://github.com/mini2Dx/miniscript/wiki/Sandboxing)

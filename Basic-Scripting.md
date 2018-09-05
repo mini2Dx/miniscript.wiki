@@ -9,6 +9,11 @@ First, create the GameScriptingEngine instance for your chosen scripting languag
 GameScriptingEngine scriptingEngine = new GroovyGameScriptingEngine();
 ```
 
+**Kotlin**
+```java
+GameScriptingEngine scriptingEngine = new KotlinGameScriptingEngine();
+```
+
 **Lua**
 ```java
 GameScriptingEngine scriptingEngine = new LuaGameScriptingEngine();
@@ -40,6 +45,12 @@ Before invoking a script, you need to establish the "bindings" of the script - t
 ```java
 ScriptBindings scriptBindings = new ScriptBindings();
 scriptingEngine.invokeScript("println \"Hello world!\"", scriptBindings);
+```
+
+**Kotlin**
+```java
+ScriptBindings scriptBindings = new ScriptBindings();
+scriptingEngine.invokeScript("print \"Hello world!\"", scriptBindings);
 ```
 
 **Lua**

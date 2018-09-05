@@ -5,6 +5,7 @@ For security reasons you may want to sandbox code execution to prevent malicious
 | Implementation | Sandbox Supported |
 | -------------- | ----------------- |
 | GroovyGameScriptingEngine | No |
+| KotlinGameScriptingEngine | No |
 | LuaGameScriptingEngine | Yes |
 | PythonGameScriptingEngine | No |
 | RubyGameScriptingEngine | No |

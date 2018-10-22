@@ -2,11 +2,11 @@ To add miniscript to your project, choose your preferred scripting language and 
 
 | Scripting Language   | Gradle Dependency    |
 | -------------------- | -------------------- | 
-| Groovy      | ```compile "org.mini2Dx:miniscript-groovy:1.0.0"``` |
-| Kotlin      | ```compile "org.mini2Dx:miniscript-kotlin:1.0.0"``` |
-| Lua      | ```compile "org.mini2Dx:miniscript-lua:1.0.0"``` |
-| Python      | ```compile "org.mini2Dx:miniscript-python:1.0.0"``` |
-| Ruby      | ```compile "org.mini2Dx:miniscript-ruby:1.0.0"``` |
+| Groovy      | ```compile "org.mini2Dx:miniscript-groovy:1.0.1"``` |
+| Kotlin      | ```compile "org.mini2Dx:miniscript-kotlin:1.0.1"``` |
+| Lua      | ```compile "org.mini2Dx:miniscript-lua:1.0.1"``` |
+| Python      | ```compile "org.mini2Dx:miniscript-python:1.0.1"``` |
+| Ruby      | ```compile "org.mini2Dx:miniscript-ruby:1.0.1"``` |
 
 If you plan to use your scripting on Android, add the following dependency to your android project.
 

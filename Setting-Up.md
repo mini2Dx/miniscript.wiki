@@ -1,8 +1,8 @@
 To add miniscript to your project, choose your preferred scripting language and add its corresponding dependency to your build.gradle (or pom.xml).
 
 | Scripting Language   | Gradle Dependency    |
-| Groovy      | ```compile "org.mini2Dx:miniscript-groovy:1.4.0"``` |
 | -------------------- | -------------------- | 
+| Groovy      | ```compile "org.mini2Dx:miniscript-groovy:1.4.0"``` |
 | Kotlin      | ```compile "org.mini2Dx:miniscript-kotlin:1.4.0"``` |
 | Lua      | ```compile "org.mini2Dx:miniscript-lua:1.4.0"``` |
 | Python      | ```compile "org.mini2Dx:miniscript-python:1.4.0"``` |
